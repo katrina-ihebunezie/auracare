@@ -104,9 +104,11 @@ PROVISIONAL_DEFAULTS: Dict[str, Dict[str, float]] = {
         "retrieval_latency_high_s": 0.70,
         "mean_unfilled_pause_warn_s": 0.90,
         "mean_unfilled_pause_high_s": 1.50,
+        "speech_rate_warn_low_sylls": 3.00,
         "speech_rate_low_sylls": 2.50,
         "speech_rate_high_sylls": 6.50,
         "min_speech_s": 5.0,
+        "lexical_diversity_warn": 0.50,
         "lexical_diversity_low": 0.40,
         # Negative-language token share of all spoken tokens.
         "negative_language_warn": 0.030,
