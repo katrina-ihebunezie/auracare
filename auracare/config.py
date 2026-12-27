@@ -69,6 +69,7 @@ PROVISIONAL_DEFAULTS: Dict[str, Dict[str, float]] = {
     },
     # -- Task 3: diadochokinetic rate /pa-ta-ka/ ----------------------------
     "task3": {
+        "ddk_rate_warn_hz": 5.50,
         "ddk_rate_low_hz": 5.00,
         "ddk_rate_critical_hz": 3.50,
         # Coefficient of variation of inter-syllable intervals.
