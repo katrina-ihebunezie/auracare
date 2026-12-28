@@ -18,7 +18,7 @@ The initial clinical wedge focuses on early-detection screening for Alzheimer's 
 
 1. **Guided Vocal Protocol (4 Tasks):**
    * **Task 1 — Sustained Phonation:** Measures vocal fold stability, fundamental frequency ($F_0$), jitter, shimmer, and harmonics-to-noise ratio (HNR).
-   * **Task 2 — Expiratory Control:** Evaluates respiratory support and maximum phonation/fricative duration.
+   * **Task 2 — Expiratory Control:** Evaluates respiratory support and maximum phonation.
    * **Task 3 — Diadochokinetic Rate (DDK):** Assesses articulatory motor speed, syllable rate, and regularity.
    * **Task 4 — Connected Speech (Picture Description):** Analyses speech fluency, speaking rate, pause patterns, hesitation markers, and optional lexical sentiment.
 2. **Multimodal Guidance:** Each step provides pre-rendered visual prompt animations (`intro.mp4`, `task1.mp4`–`task4.mp4`), on-screen pacing cues, and optional browser speech synthesis.
