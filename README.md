@@ -1,3 +1,5 @@
+Full write-up and context: [Portfolio](https://katrina-ihebunezie.forkfolio.dev)
+
 # Auracare: Vocal Biomarker & Digital Triage Prototype
 
 Bridging the virtual care data gap through scalable bioacoustic AI, real-time clinical telemetry and public health data engineering.
